@@ -30,8 +30,9 @@ const Register = () => {
     }
     setError("");
     try {
-      await axios.post("http://localhost:8000/auth/register", formData);
-      navigate("/login");
+      const res = await axios.post("http://localhost:8000/auth/register", formData);
+      localStorage.setItem("token", res.data.token); 
+      navigate("/set-mpin");
     } catch (error) {
       console.log(error);
     }

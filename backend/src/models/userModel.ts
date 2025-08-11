@@ -19,7 +19,7 @@ const userSchema = new mongoose.Schema<IUser>({
         unique: true
     },
     password: {type: String},
-    mpin: { type: String, required: true },
+    mpin: { type: String },
     
 }, {timestamps : true}
 );

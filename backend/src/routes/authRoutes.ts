@@ -1,7 +1,6 @@
 import {Router} from "express";
 import { loginFunction } from "../controller/loginFunctions";
 import { registerFunction } from "../controller/registerFunctions";
-import { auth } from "../middleware/authMiddleware";
 
 const router = Router();
 
